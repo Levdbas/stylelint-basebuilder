@@ -3,7 +3,10 @@
   "version": "3.7.1",
   "description": "The stylelint config for our default WordPress projects",
   "main": "index.js",
-  "repository": "https://github.com/Studio-Lemon/stylelint-basebuilder",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Levdbas/stylelint-basebuilder.git"
+  },
   "author": "Erik van der Bas",
   "license": "MIT",
   "peerDependencies": {
