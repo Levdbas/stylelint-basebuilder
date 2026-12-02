@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.1](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.0...3.7.1) (2026-12-02)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* add GitHub workflows for npm publishing and release management ([88bc46c](https://github.com/Levdbas/stylelint-basebuilder/commit/88bc46c2f660dc888e6db85247a6f5ea4d30e1e3))
+
 ## 3.7.0 (2026-12-02)
 
 ### ⚙️ Miscellaneous Tasks
