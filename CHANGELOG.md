@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.2](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.1...3.7.2) (2026-12-02)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* update repository field in package.json to use correct git URL format ([cfd5d2f](https://github.com/Levdbas/stylelint-basebuilder/commit/cfd5d2fe47edab8beb3e881828b5e48d165121fb))
+
 ## [3.7.1](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.0...3.7.1) (2026-12-02)
 
 
