@@ -37,7 +37,7 @@ own rules and set them as shown below.
     "stylelint-basebuilder"
   ],
   "rules": {
-    "indentation": 2
+    "max-nesting-depth": 4
   }
 }
 ```
