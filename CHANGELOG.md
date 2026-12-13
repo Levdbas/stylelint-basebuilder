@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.3](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.2...3.7.3) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* remove the duplicate prettier/prettier rule; pin workflows to v1 ([#8](https://github.com/Levdbas/stylelint-basebuilder/issues/8)) ([20223b2](https://github.com/Levdbas/stylelint-basebuilder/commit/20223b2c21601115bf646297c427d2d65e50dbeb))
+
 ## [3.7.2](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.1...3.7.2) (2026-12-02)
 
 
