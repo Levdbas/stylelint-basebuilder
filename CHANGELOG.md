@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.7.4](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.3...3.7.4) (2026-12-13)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* add Dependabot, use actions/checkout v7 (C20, C21) ([#10](https://github.com/Levdbas/stylelint-basebuilder/issues/10)) ([f23baae](https://github.com/Levdbas/stylelint-basebuilder/commit/f23baae559556b36b3fa2a1d097c5e50912b5627))
+* pin actions to commit SHAs (S12) ([#11](https://github.com/Levdbas/stylelint-basebuilder/issues/11)) ([bf947e4](https://github.com/Levdbas/stylelint-basebuilder/commit/bf947e4103d0655aec765caf0824001938789f84))
+
 ## [3.7.3](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.2...3.7.3) (2026-12-13)
 
 
