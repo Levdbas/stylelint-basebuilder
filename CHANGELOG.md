@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.5](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.4...3.7.5) (2027-01-01)
+
+
+### ⚙️ Miscellaneous Tasks
+
+* **deps-dev:** bump stylelint ([#14](https://github.com/Levdbas/stylelint-basebuilder/issues/14)) ([4a67601](https://github.com/Levdbas/stylelint-basebuilder/commit/4a67601c7f21fa69f285e31dba49eb5c97792ba4))
+
 ## [3.7.4](https://github.com/Levdbas/stylelint-basebuilder/compare/3.7.3...3.7.4) (2026-12-13)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "stylelint-basebuilder",
-  "version": "3.7.4",
+  "version": "3.7.5",
   "description": "The stylelint config for our default WordPress projects",
   "main": "index.js",
   "repository": {
